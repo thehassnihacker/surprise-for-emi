@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I'm Sorry Emaan 💔</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      background-size: 400% 400%;
+      animation: gradientMove 10s ease infinite;
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+    @keyframes gradientMove {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 650px;
+      width: 90%;
+      box-shadow: 0 0 30px rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      position: relative;
+      z-index: 2;
+    }
+    h1 {
+      font-size: 2.3rem;
+      color: #ff6b6b;
+    }
+    p {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin: 18px 0;
+    }
+    .heart {
+      font-size: 3rem;
+      animation: beat 1.3s infinite;
+    }
+    @keyframes beat {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    button {
+      background: #ff6b6b;
+      border: none;
+      color: white;
+      font-weight: 600;
+      padding: 12px 22px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 1rem;
+    }
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px #ff6b6b, 0 0 20px #ff6b6b;
+    }
+    footer {
+      margin-top: 22px;
+      font-size: 0.85rem;
+      color: #ccc;
+    }
+
+    /* Animation Box FIXED */
+    .animation {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.75);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+      z-index: 10;
+      padding: 20px;
+      text-align: center;
+    }
+    .animation.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+    .glow-heart {
+      font-size: 3.5rem;
+      color: #ff6b6b;
+      animation: glow 1.5s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff6b6b; transform: scale(1);}
+      to { text-shadow: 0 0 35px #ff8b8b; transform: scale(1.15);}
+    }
+    .thankyou {
+      margin-top: 15px;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: #fff;
+      opacity: 0;
+      animation: fadeIn 1.5s forwards;
+      animation-delay: 0.4s;
+    }
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="heart">❤️</div>
+    <h1>I'm Sorry, Emaan</h1>
+    <p>
+      Hey Emaan, I know I hurt you, and I truly regret it. I didn’t mean to make you feel bad — it was never my intention.
+      You mean so much to me, and I can’t stand the thought of losing your smile because of me.
+    </p>
+    <p>
+      Please forgive me, Emaan. Let’s forget the past and start again, because you and I — we’re better together. 💫
+    </p>
+    <button id="forgiveBtn">Forgive Me?</button>
+    <footer>— Hassnain 💌</footer>
+  </div>
+
+  <div class="animation" id="animationBox">
+    <div class="glow-heart">💖</div>
+    <div class="thankyou">Thank you, Emaan! That means the world to me 💞</div>
+  </div>
+
+  <script>
+    const forgiveBtn = document.getElementById('forgiveBtn');
+    const animationBox = document.getElementById('animationBox');
+
+    forgiveBtn.addEventListener('click', () => {
+      animationBox.classList.add('active');
+
+      // Snapchat Redirect (after animation)
+      setTimeout(() => {
+        window.location.href = "https://www.snapchat.com/add/thehassni";
+      }, 1800);
+    });
+  </script>
+
+</body>
+</html>
